@@ -1,0 +1,48 @@
+body{
+    background-color: hsl(47, 88%, 63%);
+}
+.first{
+    background-color: white;
+    max-width:30%;
+    margin: auto;
+    padding:2% 3% 2% 3% ;
+    border-radius: 10px;
+    border: solid;
+    box-shadow: black;
+    vertical-align: bottom;
+}
+
+img{
+    max-width: 100%;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+}
+h3{
+    max-width: 70px;
+    background-color: hsl(47, 88%, 63%);
+    text-align: center;
+    
+padding: 6px;
+border-radius: 5px;
+}
+.end{
+    max-width: 10%;
+}
+.bottom{
+    background-color: white;
+    text-transform: capitalize;
+}
+.money{
+    display: flex;
+    gap: 10px;
+}
+ @media screen and (max-width: 760px){
+    .first{
+        max-width: 60%;
+        position: absolute;
+        top: 10%;
+        left: 17%;
+    }
+    
+ }
